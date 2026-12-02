@@ -17,6 +17,13 @@
     <title>PetBay</title>
 </head>
 <body>
+
+<details open class="advertencia">
+    <p>
+        ⚠️ ADVERTENCIA: Esta página es solo para administradores, si usted no es un administrador no interactue ni visualice nada de lo que aquí se muestra.
+    </p>
+</details>
+
     <header>
         <div class="nombre-pagina">
             <h1>Pet<span class="blue-text">Bay</span></h1>

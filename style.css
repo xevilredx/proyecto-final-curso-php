@@ -447,3 +447,11 @@ label {
 .sacrificar-mascota:hover{
     background-color: rgb(151, 0, 0);
 }
+
+.advertencia{
+    background-color: #ffdddd;
+    color: #a00;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #a00;
+}

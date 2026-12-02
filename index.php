@@ -156,14 +156,5 @@
             <p>Todos los derechos Reservados, TiendaMuebles</p>
         </div>
     </footer>
-    <div class="cards-container">
-        <div class="card">
-            <img src="https://frutas.consumer.es/sites/frutas/files/styles/max_650x650/public/2025-04/uvas.webp.jpg?itok=mlc80HxW" alt="">
-            <h2>Uva</h2>
-            <p>Descripcion de la uva</p>
-            <p><strong>Precio:</strong> S/. 2,5</p>
-            <a href="#" class="btn-eliminar btn btn-danger">Eliminar</a>
-        </div>
-    </div>
 </body>
 </html>
